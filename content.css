@@ -1,0 +1,78 @@
+.searchnarrow-bar {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #202124;
+  background: #fff8f0;
+  border: 1px solid #f0d0a8;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 8px 0 12px;
+  box-sizing: border-box;
+}
+.searchnarrow-bar * {
+  box-sizing: border-box;
+}
+.searchnarrow-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.searchnarrow-title {
+  font-weight: 650;
+  font-size: 13px;
+}
+.searchnarrow-why {
+  color: #5f6368;
+  flex: 1;
+}
+.searchnarrow-actions {
+  display: flex;
+  gap: 8px;
+}
+.searchnarrow-bar button {
+  font: inherit;
+  border-radius: 999px;
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+.searchnarrow-bar button.searchnarrow-on {
+  border-color: #c45a00;
+  background: #ffe8d2;
+  color: #8a3b00;
+}
+.searchnarrow-reset {
+  border-style: dashed !important;
+}
+.searchnarrow-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.searchnarrow-empty {
+  color: #5f6368;
+}
+@media (prefers-color-scheme: dark) {
+  .searchnarrow-bar {
+    background: #2a2118;
+    border-color: #6a4a28;
+    color: #f1e6d8;
+  }
+  .searchnarrow-why,
+  .searchnarrow-empty {
+    color: #cbbba6;
+  }
+  .searchnarrow-bar button {
+    background: #3a2f24;
+    border-color: #6a4a28;
+    color: #f1e6d8;
+  }
+  .searchnarrow-bar button.searchnarrow-on {
+    background: #5a3208;
+    border-color: #e08940;
+    color: #ffd7b0;
+  }
+}
